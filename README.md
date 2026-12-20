@@ -15,6 +15,6 @@ Or copy the folder into `~/.hermes/skills/productivity/`.
 ## Contains
 
 - `SKILL.md` — the standard itself (hook extraction, section order, tone rules, anti-AI-slop checklist, one-line-install semantics, language toggle)
-- `LICENSE` — MIT
+- `LICENSE` — MITNC-1.0
 
-MIT © 2026 Marion Liew.
+MITNC-1.0 © 2026 Marion Liew. (SPDX: `LicenseRef-MITNC-1.0`)
